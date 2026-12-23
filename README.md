@@ -6,7 +6,7 @@
 
   <h3>THE POWER YOU REMEMBER. THE FUTURE YOU IMAGINE.</h3>
   <p><strong>Modern AI. Vintage Silicon. Featuring Rusty, your 32-bit terminal assistant.</strong></p>
-  <p><a href="https://www.legacyagent.com"><strong>www.legacyagent.com</strong></a></p>
+  <p><a href="https://portfolio-v1-tau-topaz.vercel.app/"><strong>portfolio-v1-tau-topaz.vercel.app</strong></a></p>
 
 [![Python Version](https://img.shields.io/badge/python-3.7%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -146,6 +146,6 @@ Safe diagnostic commands (`ls`, `dir`, `echo`, `ipconfig`, `systeminfo`, `cat`, 
 
 ---
 
-## 🌐 Official Website
+## 🌐 Portfolio
 
-Visit **[www.legacyagent.com](https://www.legacyagent.com)** to learn more, download demos, and view community showcases.
+Check out more projects on my portfolio: **[portfolio-v1-tau-topaz.vercel.app](https://portfolio-v1-tau-topaz.vercel.app/)**

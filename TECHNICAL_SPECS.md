@@ -17,7 +17,7 @@
 
 > **THE POWER YOU REMEMBER. THE FUTURE YOU IMAGINE.**  
 > *Modern AI. Vintage Silicon.*  
-> **Official Website:** [www.legacyagent.com](https://www.legacyagent.com)
+> **Portfolio:** [portfolio-v1-tau-topaz.vercel.app](https://portfolio-v1-tau-topaz.vercel.app/)
 
 ---
 

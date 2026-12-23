@@ -1,0 +1,36 @@
+# Local / private project rules & agent files (contains SSH paths and internal IPs)
+GEMINI.md
+.gemini/
+.antigravity/
+*conversation*
+*transcript*
+
+# Internal PDFs containing private host/IP references
+*.pdf
+
+# Internal marketing drafts & promo video generator scripts
+LAUNCH_CAMPAIGN_X.md
+PUBLIC_LAUNCH_KIT.md
+VAPORWAVE_SHORTS_KIT.md
+make_promo_video.ps1
+
+# Bundled third-party Windows XP Python installers & runtimes
+winxp_python/
+
+# Exclude large/unreviewed promo assets; keep only the 3 images referenced by README.md
+promo_assets/*
+!promo_assets/brand_logo_card.png
+!promo_assets/retro_magazine_ad_robot.jpg
+!promo_assets/retro_magazine_ad_operator.jpg
+
+# Python / runtime / editor artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+*.tmp.*
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db
